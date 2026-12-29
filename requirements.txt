@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+scikit-learn==<your Colab version>
+joblib
+reportlab
+pillow
+streamlit-geolocation
